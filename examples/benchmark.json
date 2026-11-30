@@ -1,0 +1,16 @@
+{
+  "documents": [
+    {"id": "d1", "text": "Rotate service tokens every 90 days. Revoke compromised credentials immediately."},
+    {"id": "d2", "text": "Postgres backups run nightly. Restore recovery drills take place monthly."},
+    {"id": "d3", "text": "The ingestion pipeline retries failed batches with exponential backoff."},
+    {"id": "d4", "text": "Search indexes are rebuilt when the embedding model version changes."},
+    {"id": "d5", "text": "Never share credentials in a support ticket."}
+  ],
+  "cases": [
+    {"id":"q1", "slice":"security", "query":"rotate service tokens", "relevant":["d1"]},
+    {"id":"q2", "slice":"security", "query":"share credentials support", "relevant":["d5"]},
+    {"id":"q3", "slice":"operations", "query":"postgres backup restore", "relevant":["d2"]},
+    {"id":"q4", "slice":"operations", "query":"ingestion retry failed batch", "relevant":["d3"]},
+    {"id":"q5", "slice":"search", "query":"embedding index rebuild", "relevant":["d4"]}
+  ]
+}
